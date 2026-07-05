@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — NotebookLM Organizer</title>
+<style>
+  body {
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 24px 80px;
+    line-height: 1.6;
+    color: #202124;
+  }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .updated { color: #5f6368; font-size: 14px; margin-bottom: 32px; }
+  h2 { font-size: 19px; margin-top: 36px; margin-bottom: 10px; border-bottom: 1px solid #dadce0; padding-bottom: 6px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  code { background: #f1f3f4; padding: 1px 6px; border-radius: 4px; font-size: 0.9em; }
+  a { color: #1a73e8; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy</h1>
+  <div class="updated">NotebookLM Organizer — Last updated: July 2026</div>
+
+  <p>NotebookLM Organizer ("the extension") is a Chrome extension that adds folder and tag organization to Google NotebookLM. This page explains what data the extension handles and how.</p>
+
+  <h2>Summary</h2>
+  <ul>
+    <li>The extension does not operate any server. There is no backend collecting or receiving your data.</li>
+    <li>All data the extension creates (folders, tags, and which notebooks they're assigned to) is stored using Chrome's built-in <code>chrome.storage</code> APIs, inside your own browser/Google account.</li>
+    <li>The extension does not use analytics, does not track browsing activity, and does not sell or share data with any third party.</li>
+  </ul>
+
+  <h2>What data the extension stores</h2>
+  <ul>
+    <li><strong>Folders and tags you create</strong>, and which notebooks are assigned to them — stored via <code>chrome.storage.sync</code>, so this data syncs across devices where you're signed into the same Chrome/Google account, subject to Google's own Chrome Sync behavior and encryption.</li>
+    <li><strong>Notebook titles and URLs</strong> read from the NotebookLM page you're viewing, cached locally via <code>chrome.storage.local</code> so the side panel can display your notebook list without re-scanning the page every time.</li>
+  </ul>
+  <p>None of this data is transmitted anywhere by the extension itself. It never leaves the storage APIs provided by Chrome.</p>
+
+  <h2>What the extension does <em>not</em> do</h2>
+  <ul>
+    <li>It does not send any data to a server operated by the developer — none exists.</li>
+    <li>It does not collect analytics or usage statistics.</li>
+    <li>It does not track your activity on any site other than <code>notebooklm.google.com</code>.</li>
+    <li>It does not sell, rent, or share your data with third parties.</li>
+    <li>It does not read or modify the content of your NotebookLM notebooks (sources, chat, notes) — only notebook titles and the tag/folder organization you create.</li>
+  </ul>
+
+  <h2>Permissions</h2>
+  <p>The extension requests the minimum Chrome permissions needed for its features:</p>
+  <ul>
+    <li><code>storage</code> — to save your folders, tags, and notebook organization as described above.</li>
+    <li><code>sidePanel</code> — to display the extension's UI as a Chrome side panel.</li>
+    <li><code>tabs</code> — to detect when you're on a NotebookLM tab (so the panel only appears there) and to open/navigate notebook links from the panel.</li>
+    <li><strong>Host permission for <code>https://notebooklm.google.com/*</code></strong> — the extension's content script only runs on NotebookLM's own domain, to add tag/folder controls to notebook cards and read notebook titles. No other website is accessed.</li>
+  </ul>
+
+  <h2>Data deletion</h2>
+  <p>Uninstalling the extension removes its locally cached data. Data stored via <code>chrome.storage.sync</code> is managed by Chrome Sync and can be cleared from your Google Account's Chrome Sync data, or by using the extension's own "Export/Import" and folder/tag deletion controls before uninstalling.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be published at this same URL with a revised "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be filed as an issue on the project's <a href="https://github.com/kwedmon/notebooklm-organizer">GitHub repository</a>.</p>
+</body>
+</html>
