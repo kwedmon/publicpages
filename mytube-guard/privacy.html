@@ -84,13 +84,13 @@
     </div>
     <div class="hero">
       <div>
-        <p class="eyebrow">Privacy policy · Effective July 12, 2026</p>
+        <p class="eyebrow">Privacy policy · Effective July 13, 2026</p>
         <h1>Your focus stays yours.</h1>
         <p class="lede">MyTube Guard is local-first: your rules, personal lists, and viewing-related metadata remain under your control.</p>
       </div>
       <aside class="status" aria-label="Privacy summary">
-        <strong>Local by design</strong>
-        <p>No analytics. Your rules and personal lists stay on your device in the current release.</p>
+        <strong>Local-first by design</strong>
+        <p>Your rules and personal lists stay on your device. Optional account sign-in is limited to identity and session handling.</p>
       </aside>
     </div>
   </header>
@@ -99,6 +99,7 @@
     <nav aria-label="Privacy policy sections">
       <strong>On this page</strong>
       <a href="#scope">Scope</a>
+      <a href="#account">Optional account</a>
       <a href="#data">Local data</a>
       <a href="#use">How it is used</a>
       <a href="#pin">Dashboard PIN</a>
@@ -113,7 +114,18 @@
       <section id="scope">
         <h2>Scope</h2>
         <p>This policy explains how the MyTube Guard Chrome extension, published by Sopenu Lab, handles information while providing YouTube filtering, organization, focus, and Dashboard Lock features.</p>
-        <p>The current release does not require a Sopenu Lab account and does not include analytics, advertising trackers, or cloud synchronization.</p>
+        <p>Signed-out local use remains available without signing in. MyTube Guard also offers an optional Sopenu Account for account identity. The current release adds no analytics or advertising trackers and does not synchronize extension Settings, Rules, or Saved videos.</p>
+      </section>
+
+      <section id="account">
+        <h2>Optional Sopenu Account</h2>
+        <p>If you choose Google sign-in, Supabase handles authentication for the optional Sopenu Account. Google and Supabase may process your Google Account email, provider user identifier, and basic profile identity such as your name or avatar when Google supplies it for login.</p>
+        <p>MyTube Guard does not access Gmail messages or your Gmail mailbox and does not use the Gmail API. Google sign-in does not give the extension permission to read Gmail, contacts, Drive files, or other Google product content.</p>
+        <div class="fact-grid">
+          <div class="fact"><strong>Account identity</strong><span>The minimum Google identity and Sopenu profile data needed to sign in and manage the account.</span></div>
+          <div class="fact"><strong>Session storage</strong><span>The Supabase session is stored in extension-private IndexedDB so you can remain signed in.</span></div>
+        </div>
+        <p>Settings, Rules, and Saved videos do not sync to the Sopenu Account or cloud in this release.</p>
       </section>
 
       <section id="data">
@@ -145,20 +157,20 @@
       </section>
 
       <section id="sharing">
-        <h2>No transmission, sale, or sharing</h2>
-        <p>The current release does not transmit extension settings, rules, video records, classifications, or Dashboard Lock data to Sopenu Lab or third parties.</p>
+        <h2>Transmission, sale, and sharing</h2>
+        <p>The current release does not transmit extension settings, rules, video records, classifications, Saved videos, or Dashboard Lock data to Sopenu Lab or third parties. If you choose account sign-in, identity and authentication requests are transmitted to Google and the exact Supabase project used for the Sopenu Account.</p>
         <ul>
           <li>We do not sell or rent extension data.</li>
-          <li>We do not use extension data for advertising or analytics.</li>
+          <li>We add no analytics or advertising trackers and do not use extension data for advertising.</li>
           <li>We do not use extension data for creditworthiness or lending decisions.</li>
-          <li>Sopenu Lab personnel cannot read data stored in your local Chrome extension storage.</li>
+          <li>Sopenu Lab personnel cannot read data stored in your local Chrome extension storage. Account administration may expose the minimum account identity and profile data when needed for support, security, or legal obligations.</li>
         </ul>
         <p>When you choose to open a YouTube video, the support site, or the Sopenu Lab website, your browser navigates to that destination at your request. Those sites apply their own privacy practices.</p>
       </section>
 
       <section id="retention">
         <h2>Retention and deletion</h2>
-        <p>Records remain in Chrome extension storage until you delete an available Dashboard item or rule, an automatic retention rule removes an eligible record, or you uninstall MyTube Guard. Uninstalling the extension normally removes Chrome's locally stored data for the extension.</p>
+        <p>Records remain in Chrome extension storage until you delete an available Dashboard item or rule, an automatic retention rule removes an eligible record, or you uninstall MyTube Guard. Uninstalling the extension normally removes Chrome's locally stored data and extension-private account session. You can also sign out to remove the active local account session or use Sopenu Account controls to request account deletion.</p>
       </section>
 
       <section id="limits">
@@ -179,7 +191,7 @@
   </main>
 
   <footer>
-    <div class="shell">MyTube Guard · Sopenu Lab · Effective July 12, 2026</div>
+    <div class="shell">MyTube Guard · Sopenu Lab · Effective July 13, 2026</div>
   </footer>
 </body>
 </html>
